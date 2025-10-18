@@ -173,4 +173,9 @@ poetry.toml
 # LSP config files
 pyrightconfig.json
 
+pipeline1/data/nyt.csv
+pipeline1/data/yellow_tripdata_2024-01.parquet
+pipeline1/nyc-tlc-data 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+
